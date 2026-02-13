@@ -1,0 +1,10 @@
+# U-Net Variant Research Platform Dependencies
+# U-Net 变体科研实验平台依赖
+
+# torch>=1.9.0
+# torchvision>=0.10.0
+
+numpy>=1.19.0
+Pillow>=8.0.0
+matplotlib>=3.3.0
+PyQt5>=5.15.0
